@@ -1,0 +1,20 @@
+{
+  "date_hkt": "2026-11-29",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-11-28 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Prompts should feel a little delusional",
+          "url": "https://x.com/poteto/status/2126754224843473374",
+          "summary": "Lauren says useful prompts should feel a little delusional: make this 100x faster, delete half the codebase without breaking anything, turn every fixed bug into a property test, and formally prove implicit invariants or find counterexamples."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
