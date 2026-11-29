@@ -16,5 +16,35 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-11-28",
+    "pick_count": 3,
+    "items": [
+      {
+        "channel": "Grok",
+        "title": "Grok Bot for Finance Teams: How we built our order-to-cash Bots",
+        "url": "https://www.youtube.com/watch?v=hr4I3kKpNBc",
+        "video_id": "hr4I3kKpNBc",
+        "vertical": false,
+        "summary": "In this 56-minute workshop, SpaceXSI's finance team shows how they built five scoped order-to-cash Grok Bots, with standing instructions kept in a code repo so every update needs a pull-request review."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "This Cheap AI Video Model Made a Cartoon From Two Pictures | Higgsfield MAGI-2",
+        "url": "https://www.youtube.com/watch?v=zIhZ3r0VJ6Q",
+        "video_id": "zIhZ3r0VJ6Q",
+        "vertical": true,
+        "summary": "A 32-second MAGI-2 short turns two stills into a painterly cartoon, with hand-drawn-style poses and a coiled-neck gag at the end."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "This Quality for $0.08 a Second? A Selfie Ad From Two Photos | Higgsfield MAGI-2",
+        "url": "https://www.youtube.com/watch?v=__cMZ9LKjAg",
+        "video_id": "__cMZ9LKjAg",
+        "vertical": true,
+        "summary": "MAGI-2 builds a phone-filmed-looking lipstick selfie ad from two photos, keeping the product logo intact, at about $0.08 a second."
+      }
+    ]
   }
 }
