@@ -1,0 +1,25 @@
+{
+  "date_hkt": "2026-11-30",
+  "youtube": {
+    "content_date_hkt": "2026-11-29",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "This Cheap AI Video Model Keeps Your Robot the Same in Every Shot | Higgsfield MAGI-2",
+        "url": "https://www.youtube.com/watch?v=NTLetJ32XPE",
+        "video_id": "NTLetJ32XPE",
+        "vertical": true,
+        "summary": "A 32-second MAGI-2 short keeps a robot identical across fight shots by using a studio turnaround video as reference, including a spiked piston fist, at about $0.08 a second."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "Anthropic上市後狀況如何？合理價值該怎麼看？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=42uVBXzSmCI",
+        "video_id": "42uVBXzSmCI",
+        "vertical": true,
+        "summary": "A 1:17 course short on how Anthropic is doing after its listing and how to think about a reasonable valuation."
+      }
+    ]
+  }
+}
