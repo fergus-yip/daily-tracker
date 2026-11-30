@@ -1,5 +1,22 @@
 {
   "date_hkt": "2026-11-30",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-11-29 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Empirical prompts",
+          "url": "https://x.com/poteto/status/2127183911050690606",
+          "summary": "Lauren says it’s a cheat code to sprinkle “empirical” into prompts: tell the agent to be empirical, or to prove its work empirically."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-11-29",
     "pick_count": 2,
