@@ -1,0 +1,17 @@
+{
+  "date_hkt": "2026-12-01",
+  "youtube": {
+    "content_date_hkt": "2026-11-30",
+    "pick_count": 1,
+    "items": [
+      {
+        "channel": "Kelly Tsai",
+        "title": "終端機Terminal完整教學！10個必懂的指令，學會看懂AI寫程式時到底在做什麼！｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=Dpept-jb8W4",
+        "video_id": "Dpept-jb8W4",
+        "vertical": false,
+        "summary": "Kelly walks through 10 essential Terminal commands so you can follow what AI is actually doing when it writes and runs code (15:22 tutorial, 20:00 HKT)."
+      }
+    ]
+  }
+}
