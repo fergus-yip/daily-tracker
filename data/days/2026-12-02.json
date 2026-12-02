@@ -1,0 +1,56 @@
+{
+  "date_hkt": "2026-12-02",
+  "x": {
+    "pick_count_total": 7,
+    "watch_count": 7,
+    "trendy_count": 0,
+    "window_since": "2026-12-01 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Event-based routines",
+          "url": "https://x.com/poteto/status/2127826975704088770",
+          "summary": "Grok Bot can now start work the moment something happens, such as a prospect reply, a paid invoice, or a Slack message, instead of checking your apps on a schedule; ask your bot to convert your routines to event-based ones so it only wakes when it needs to."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Grok Build rewrite in one project",
+          "url": "https://x.com/poteto/status/2127626859857002670",
+          "summary": "Lauren shares stats from the Grok Build Agents Window rewrite: it was done almost entirely in a single multiplayer Team Project with about 30 people collaborating."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "What 2,000 PRs a month are for",
+          "url": "https://x.com/poteto/status/2127686467283714206",
+          "summary": "Challenged on why a chat app needs so many PRs, she lists the real backlog: performance, refactors, bug fixes, evals, backend work, polish, a new compiler and static analysis tool, a Rust rewrite, a new language, and improvements to their virtualization library and client framework."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Agents free up the backlog",
+          "url": "https://x.com/poteto/status/2127688366926016618",
+          "summary": "She says that list of work existed even before agents; the difference is she finally has time to do it."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Lots of Projects in Grok Build",
+          "url": "https://x.com/poteto/status/2127692732802207901",
+          "summary": "Asked how she keeps all of that in her head, she says she uses lots of Projects in Grok Build and has gotten used to context switching."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Groktimus response time",
+          "url": "https://x.com/poteto/status/2127838730383663115",
+          "summary": "She calls out the incredible response time of Groktimus, a real-time computer-use model from the SpaceXSI and Tesla SI teams, in a Diablo IV livestream (https://x.com/i/broadcasts/2ybpzvlpKYJlnP)."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Sweat the details",
+          "url": "https://x.com/poteto/status/2127878696308822509",
+          "summary": "Pointing at GTA 6’s richly detailed world, she argues there is no substitute for giving a damn and sweating the details, especially now that anyone can build."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
