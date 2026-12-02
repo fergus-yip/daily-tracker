@@ -52,5 +52,43 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-01",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Grok",
+        "title": "What's New in Grok Bot #3",
+        "url": "https://www.youtube.com/watch?v=V2OVD7K6KBo",
+        "video_id": "V2OVD7K6KBo",
+        "vertical": false,
+        "summary": "Larry Jing, Lingxi Li, and Akshaya Dinesh walk through two new Grok Bot capabilities: outbound calling, with a live cable-cancellation demo, and Meetings, including sending a personal or Team Bot into a call you can't attend (46:23 workshop, 06:28 HKT)."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "The ONLY Motion Graphics Guide You Need in 2027 (Take My Prompts)",
+        "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+        "video_id": "aI3GJhX8rQs",
+        "vertical": false,
+        "summary": "A walkthrough of making four motion-graphics videos from scratch with Claude Code, Fable 5.2, and Higgsfield MCP—a 2D explainer, a podcast Reel, a 3D product ad, and a launch video—plus early cuts, fixes, and what each one cost (12:25, 00:35 HKT)."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "壹加壹的令完全不會寫程式，卻靠AI花半年做出產品！上線兩天就一萬人註冊，到現在經營得如何？｜What's Next? EP22 ft. 壹加壹 令 @illyandlean ｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=ax7OCaTXO4c",
+        "video_id": "ax7OCaTXO4c",
+        "vertical": false,
+        "summary": "What's Next EP22 interview with 壹加壹's 令, who built a product with AI in six months despite not knowing how to code, hit 10,000 signups in two days, and talks about how the business is going now (44:56, 20:00 HKT)."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "是個人都會用 AI，11 個 AI 改變生活的真實案例",
+        "url": "https://www.youtube.com/watch?v=mx2AmV8GmGQ",
+        "video_id": "mx2AmV8GmGQ",
+        "vertical": false,
+        "summary": "Walks through 11 real cases of people using AI on everyday problems, from recovering bitcoin locked for 11 years and retrofitting appliances, to building a voice LINE assistant for a blind mother (14:26, 17:30 HKT)."
+      }
+    ]
   }
 }
