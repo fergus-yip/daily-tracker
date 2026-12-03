@@ -1,0 +1,62 @@
+{
+  "date_hkt": "2026-12-03",
+  "x": {
+    "pick_count_total": 8,
+    "watch_count": 8,
+    "trendy_count": 0,
+    "window_since": "2026-12-02 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Grok Bot Apple Home Screen widget",
+          "url": "https://x.com/poteto/status/2128161828916326539",
+          "summary": "Lauren shares that you can add Grok Bots to your iPhone Home Screen with a new Apple widget to see updates at a glance and message your bots quickly."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Engineer a codebase agents write well",
+          "url": "https://x.com/poteto/status/2128170764520260001",
+          "summary": "Pushing back on the idea that LLM-generated code only adds churn, she says it is definitely possible, though still difficult, to engineer a codebase in which agents write good code by default."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Run your business with Grok Bot",
+          "url": "https://x.com/poteto/status/2128208354845581697",
+          "summary": "Quoting the official Grok Bot account, she says you can run an entire business with Grok Bot, pointing to connectors that cover bookkeeping, store ops, sales, and marketing end to end."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Learn new words so you can ask for them",
+          "url": "https://x.com/poteto/status/2128224903812006072",
+          "summary": "Lauren argues you can only ask for what you can imagine, and lists terms such as coyote time, perceived latency, optimistic UI, graceful degradation, and linearizability."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Try pstack’s /reframe",
+          "url": "https://x.com/poteto/status/2128227297828421937",
+          "summary": "She follows up by pointing to pstack’s /reframe skill to help you learn and actually use those words (https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md)."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "54 connectors and Microsoft Teams",
+          "url": "https://x.com/poteto/status/2128230341278351383",
+          "summary": "Lauren amplifies that Grok Bot shipped 54 connectors in November and now works in Microsoft Teams, including new ones for marketing, finance, data, builders, sales, ops, and everyday tools such as Uber and Eight Sleep."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "What’s new in Grok Bot",
+          "url": "https://x.com/poteto/status/2128233327656394954",
+          "summary": "She shares Matty’s recap video of recent Grok Bot features: smarter Slack bots, restock alerts and Buy now, more usage, QuickBooks, the community directory, X drafts, Ashby, email improvements, Vault and payments, meetings, Salesforce widgets, and reconnect cards."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "OpenAI models in Grok Build",
+          "url": "https://x.com/poteto/status/2128278191341203879",
+          "summary": "Thanking the team, she highlights that OpenAI models, including the GPT 6 family (Astra and Sol 6.2), are now available in Grok Build so you can choose among third-party models."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
