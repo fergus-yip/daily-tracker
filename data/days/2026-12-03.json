@@ -58,5 +58,35 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-02",
+    "pick_count": 3,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Film Once, Change Everything | Higgsfield Editing Room",
+        "url": "https://www.youtube.com/watch?v=lo6ETjCD5rA",
+        "video_id": "lo6ETjCD5rA",
+        "vertical": true,
+        "summary": "A 1:00 short introducing Higgsfield Editing Room, which lets you change a background, swap outfits, replace objects, or fix one detail without redoing the rest of the video."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "AI Video Editing on a Timeline | Higgsfield Editing Room",
+        "url": "https://www.youtube.com/watch?v=Yw9iZ1bCOz0",
+        "video_id": "Yw9iZ1bCOz0",
+        "vertical": true,
+        "summary": "A 0:38 short on timeline editing in Editing Room: select part of a clip and swap the person, change the location, move the camera, or relight only that section."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "Below The Surface | AI Animated Short Film | Higgsfield Originals(2026)",
+        "url": "https://www.youtube.com/watch?v=mtzoeq0LCog",
+        "video_id": "mtzoeq0LCog",
+        "vertical": false,
+        "summary": "A 10:48 psychological short in a painterly gouache style, made in Higgsfield with Seedance 2.5 and ElevenLabs voices; prompts and assets are shared so you can rebuild any shot."
+      }
+    ]
   }
 }
