@@ -1,0 +1,44 @@
+{
+  "date_hkt": "2026-12-04",
+  "x": {
+    "pick_count_total": 5,
+    "watch_count": 5,
+    "trendy_count": 0,
+    "window_since": "2026-12-03 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Voice experience for Grok Bot",
+          "url": "https://x.com/poteto/status/2128560886860423291",
+          "summary": "She retweeted John Bai’s write-up on Grok Bot voice: dictate into the chat you’re already in, think out loud on a call that leaves a summary and transcript, use it in CarPlay or a Tesla, let the bot place calls with your approval, or have it listen in on Google Meet."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Unstructured text is a liability",
+          "url": "https://x.com/poteto/status/2128593148456898836",
+          "summary": "Lauren says most unstructured text in a codebase is a liability for agents, so you should run evals (it can actually hurt performance) and make the rules obvious in code instead."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "A prompt to prune agent text",
+          "url": "https://x.com/poteto/status/2128595523787431957",
+          "summary": "She shares a tryable prompt: inventory AGENTS.md, skills, and rules, turn enforceable claims into lints, types, and tests, then keep leftover prose only if a blinded ablation eval shows it earns its context window."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "pstack /no-comments skill",
+          "url": "https://x.com/poteto/status/2128596544651927852",
+          "summary": "Asked whether comments count as unstructured text, she says yes and points to pstack’s /no-comments skill as a way to strip them out."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Claude desktop apps on Ubuntu and Debian",
+          "url": "https://x.com/felixrieseberg/status/2128521769292317172",
+          "summary": "Felix notes that Claude’s install-as-app desktop artifacts, already on Mac and Windows, now work on Ubuntu and Debian."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
