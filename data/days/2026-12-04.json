@@ -40,5 +40,43 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-03",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Seed Audio 1.5 | AI Sound for Your Videos",
+        "url": "https://www.youtube.com/watch?v=sVwLiuWg0Jg",
+        "video_id": "sVwLiuWg0Jg",
+        "vertical": true,
+        "summary": "Higgsfield's Seed Audio 1.5 watches a clip and generates dialogue, music, and effects in one pass (up to 6 minutes), with separate stems, six voice references, and dubbing in 30+ languages."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "166 Edits to One Image | Introducing Ideogram 4.6",
+        "url": "https://www.youtube.com/watch?v=ztBbNegUQfk",
+        "video_id": "ztBbNegUQfk",
+        "vertical": true,
+        "summary": "Ideogram 4.6 is now on Higgsfield, shown making 166 edits to a single image with less pixel drift, more consistent characters and colors, and native 4K output."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "Claude Code規則寫越多越笨？連Claude Code之父都叫你定期刪光！CLAUDE.md完整教學｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=NSkwOZodJEw",
+        "video_id": "NSkwOZodJEw",
+        "vertical": false,
+        "summary": "A 14-minute CLAUDE.md tutorial on why stacking too many Claude Code rules can hurt results, and how to keep those project instructions lean — including the advice to periodically clear them out."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "你還是會需要一支 Hermes Agent",
+        "url": "https://www.youtube.com/watch?v=YoQtlLDjk0I",
+        "video_id": "YoQtlLDjk0I",
+        "vertical": false,
+        "summary": "A beginner-friendly 33-minute guide to running the open-source Hermes Agent on your own computer, Mac mini, or VPS, covering models, Telegram, memory, skills, scheduling, and multi-agent workflows so the assistant stays under your control."
+      }
+    ]
   }
 }
