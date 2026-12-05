@@ -1,5 +1,52 @@
 {
   "date_hkt": "2026-12-05",
+  "x": {
+    "pick_count_total": 6,
+    "watch_count": 6,
+    "trendy_count": 0,
+    "window_since": "2026-12-04 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Deep dive on Grok Bot 1.0",
+          "url": "https://x.com/poteto/status/2128726142148628828",
+          "summary": "Lauren calls swyx’s hour-long AI Engineer CODE interview a ton of fun; it covers sending her bot to talk to a coworker’s bot in Slack and come back with a PR, what shipped in Grok Bot 1.0, and turning past sessions into skills."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Agent-session prompting walkthrough",
+          "url": "https://x.com/poteto/status/2128750754047611190",
+          "summary": "She retweeted davis7’s video, inspired by Lauren’s posts, walking through recent agent sessions to show what prompting looks like now and how he’s getting more out of his agents."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Grok for Builders",
+          "url": "https://x.com/poteto/status/2128910475153080726",
+          "summary": "She retweeted the launch of Grok for Builders, a program for developers and open-source maintainers that offers tokens, early access, and a direct line to the Grok team; apply at https://grok.com/builders."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Calls from your own phone number",
+          "url": "https://x.com/poteto/status/2128929591792398663",
+          "summary": "She retweeted that Grok Bot can now place calls from your own phone number, part of a few quality-of-life updates."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Track your health with Grok Bot",
+          "url": "https://x.com/poteto/status/2128970564102709632",
+          "summary": "Lauren highlights that Grok Bot on iOS can now connect to Apple Health so you can track workouts, sync data from other apps, and ask questions about your health."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Use LLMs as writing editors",
+          "url": "https://x.com/felixrieseberg/status/2128930123604959707",
+          "summary": "Felix argues models are still poor authors but excellent editors, and shares a workflow: clarify what you mean, outline, write a throwaway draft yourself, then have the model critique and vary the prose (https://felixrieseberg.com/the-slop-machine-is-a-great-editor/)."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-04",
     "pick_count": 4,
