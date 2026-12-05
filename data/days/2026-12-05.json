@@ -1,0 +1,41 @@
+{
+  "date_hkt": "2026-12-05",
+  "youtube": {
+    "content_date_hkt": "2026-12-04",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Grok",
+        "title": "Introducing Grok Bot 1.0",
+        "url": "https://www.youtube.com/watch?v=VQBtarB3P9o",
+        "video_id": "VQBtarB3P9o",
+        "vertical": false,
+        "summary": "A 1:19 intro to Grok Bot 1.0: proactive AI teammates that work in your tools, join Slack and Microsoft Teams, and sit in on meetings."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Turn Your Photos Into a Cartoon Gift | Higgsfield Isekai",
+        "url": "https://www.youtube.com/watch?v=YE56T8euCT8",
+        "video_id": "YE56T8euCT8",
+        "vertical": true,
+        "summary": "Higgsfield Isekai turns photos of you, family, friends, or a pet into a cartoon gift, with Individual, Couple, Family, and Friends presets and control over which characters and locations change."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "The $2M AI Film Pipeline — Free Live Workshop | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=3RQ981YNzgk",
+        "video_id": "3RQ981YNzgk",
+        "vertical": true,
+        "summary": "A 32-second promo for Higgsfield’s first free live workshop on the $2 million AI-film pipeline they used, plus a 500,000-credit giveaway during the session."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "The Only Industry-Level Pipeline for AI Animated Characters",
+        "url": "https://www.youtube.com/watch?v=_m7oNOKvm_w",
+        "video_id": "_m7oNOKvm_w",
+        "vertical": false,
+        "summary": "A 23:44 walkthrough on keeping AI animated characters consistent with Claude, Higgsfield MCP, and Seedance 2.5, comparing character sheets, video references, and 360° turnarounds, with prompts and assets included."
+      }
+    ]
+  }
+}
