@@ -28,5 +28,43 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-05",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Up to 100% Cashback on Seedance 2.5 | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=dzG2Zst1wXE",
+        "video_id": "dzG2Zst1wXE",
+        "vertical": true,
+        "summary": "Higgsfield is offering up to 100% credit cashback on Seedance 2.5 generations (120% for new enterprise users), with returned credits to be spent by year-end, and plan discounts of up to 70% off are back."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "$1,000,000 Higgsfield Talent Contest Results Announcement (2026)",
+        "url": "https://www.youtube.com/watch?v=cU9O5QRBmxQ",
+        "video_id": "cU9O5QRBmxQ",
+        "vertical": false,
+        "summary": "Higgsfield and judge Jama Jurabaev reveal the $1 million Talent Contest winners: more than 3,000 AI films submitted in two weeks, with 15 category winners, audience-choice awards, and three grand-prize films."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Master Higgsfield AI in 30 Minutes (Full Tutorial)",
+        "url": "https://www.youtube.com/watch?v=9OCjtX42iVs",
+        "video_id": "9OCjtX42iVs",
+        "vertical": false,
+        "summary": "In Episode 1 of the Ultimate Beginner's Guide to AI Video, Adil walks through Higgsfield's interface, plans and credits, picking models, and turning a single image into your first AI video ad in about 30 minutes."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "黃仁勳遭美國國會連轟三小時！晶片走私、婚外情全被問，NVIDIA 會出事嗎？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=r3m3ICPkeHk",
+        "video_id": "r3m3ICPkeHk",
+        "vertical": false,
+        "summary": "Kelly recaps Jensen Huang's more-than-three-hour U.S. Senate Banking Committee grilling on alleged chip smuggling and questions about an affair, and asks whether NVIDIA is actually in trouble."
+      }
+    ]
   }
 }
