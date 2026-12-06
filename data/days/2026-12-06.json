@@ -1,0 +1,32 @@
+{
+  "date_hkt": "2026-12-06",
+  "x": {
+    "pick_count_total": 3,
+    "watch_count": 3,
+    "trendy_count": 0,
+    "window_since": "2026-12-05 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Post-quantum migration Project",
+          "url": "https://x.com/poteto/status/2129008215371464875",
+          "summary": "She retweeted Grok Build’s Project that audits a codebase against the NSA’s six post-quantum actions, opens PRs for the fixes, and offers $1,000 in credits for eligible teams (https://grok.com/news/post-quantum-migration-with-grok-build)."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Samwise, a codebase-gardening bot",
+          "url": "https://x.com/poteto/status/2129302748898484386",
+          "summary": "Lauren introduced samwise, a new Grok Bot that sets up a regular routine to make your codebase more deterministic, verifiable, and token-efficient for agents, using pstack under the hood (https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP)."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Grok Bot already has multi-account support",
+          "url": "https://x.com/poteto/status/2129305289971113991",
+          "summary": "She confirmed the feature is already in Grok Bot, and told someone who couldn’t find it on Windows or iOS to click Add account."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
