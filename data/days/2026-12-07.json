@@ -1,0 +1,86 @@
+{
+  "date_hkt": "2026-12-07",
+  "x": {
+    "pick_count_total": 12,
+    "watch_count": 12,
+    "trendy_count": 0,
+    "window_since": "2026-12-06 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Centralized factories are planned economies",
+          "url": "https://x.com/poteto/status/2129382835240710394",
+          "summary": "Lauren calls centralized software factories planned economies and says to bet on individual excellence instead, quoting her AIE talk."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Deterministic bot template for consistent formats",
+          "url": "https://x.com/poteto/status/2129446769574736124",
+          "summary": "For teams that need the same letters, reports, or decks every time, she points to a Grok Bot template in her Automate Anything post that turns those workflows into deterministic code."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Deterministic guardrails save tokens",
+          "url": "https://x.com/poteto/status/2129498256610832769",
+          "summary": "She says making constraints and guardrails deterministic is a cheaper way to save tokens than piling on more rules and skills."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "extract-taste skill for visual design",
+          "url": "https://x.com/poteto/status/2129499522242146793",
+          "summary": "She highlights Ibelick’s extract-taste skill, which takes a visual reference and recreates its typography, components, layouts, and motion on a canvas so you or your agent can study the design language."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "pstack as a temporary patch",
+          "url": "https://x.com/poteto/status/2129623012693725272",
+          "summary": "She describes pstack as a disappearing plugin — a temporary patch that will shrink away as models start doing that work on their own."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Let code and workflows govern themselves",
+          "url": "https://x.com/poteto/status/2129624509712138361",
+          "summary": "Invest in your codebase, static analysis, and verification so code and workflows govern themselves, she says; she'd rather a small team of strong engineers than a large one forced into a management-defined workflow, because engineers don’t want a centralized factory, CTOs do."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Eval whether ADRs help or hurt agents",
+          "url": "https://x.com/poteto/status/2129636897622516071",
+          "summary": "She says you should eval whether architecture decision records help or hurt your agents, pointing back to her note that unstructured codebase text can be a liability and is often better made obvious in code."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Rigid factory process may be obsolete soon",
+          "url": "https://x.com/poteto/status/2129659058378453421",
+          "summary": "She adds that the bitter lesson likely means models will do factory-like work on their own, so any rigid process may be obsolete in about six months."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "KTLO agents are easy to set up",
+          "url": "https://x.com/poteto/status/2129659946304442814",
+          "summary": "Agreeing that factories fit low-creativity chores, she notes it’s now trivial to set up keep-the-lights-on agents in most harnesses for maintenance and routine fixes."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Don’t impose token budgets",
+          "url": "https://x.com/poteto/status/2129662071524725004",
+          "summary": "She says to let engineers experiment with AI and upgrade their craft rather than imposing token budgets, and points to Geoffrey Huntley’s post that teams too busy for AI experiments are preparing to be replaced."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Grok Build can use all the best models",
+          "url": "https://x.com/poteto/status/2129694266599587903",
+          "summary": "One of the best features of Grok Build, she says, is that you can use all the best models, not only the one her company makes."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Drop the “software factory” term",
+          "url": "https://x.com/poteto/status/2129695258489590050",
+          "summary": "She says the term “software factory” has become as meaningless as Web 2.0 and she'd rather talk about the new building blocks and primitives of software engineering than sell factories."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
