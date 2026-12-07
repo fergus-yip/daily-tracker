@@ -82,5 +82,27 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-06",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Why Your AI Ad Keeps Changing Faces | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=E_66ZYxNy8I",
+        "video_id": "E_66ZYxNy8I",
+        "vertical": true,
+        "summary": "A 39-second short on why the same prompt can change a character’s face, outfit, and product, and how reusing reference images for character, location, and product keeps ads consistent across scenes."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "連知名密碼管理器1Password都被駭了！你的密碼真的還安全嗎？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=_aHIZzLrYXI",
+        "video_id": "_aHIZzLrYXI",
+        "vertical": false,
+        "summary": "An 11:56 cybersecurity explainer on reports that 1Password was hacked, and whether your passwords are still safe."
+      }
+    ]
   }
 }
