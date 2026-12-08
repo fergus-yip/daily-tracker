@@ -1,0 +1,44 @@
+{
+  "date_hkt": "2026-12-08",
+  "x": {
+    "pick_count_total": 5,
+    "watch_count": 5,
+    "trendy_count": 0,
+    "window_since": "2026-12-07 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Expo connector for Grok Bot",
+          "url": "https://x.com/poteto/status/2130013041517580617",
+          "summary": "She retweeted that the Expo connector for Grok Bot is live, so you can give your bot a mobile app idea and have it build it; install in one click at https://x.ai/bot/plugin/88596833."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Multiplayer agents in Grok Bot and Grok Build",
+          "url": "https://x.com/poteto/status/2130034239722971458",
+          "summary": "Quoting Grok Build’s news that its agents are now multiplayer by default, Lauren says multiplayer is one of the best features in both products: her team rewrote Cursor and made it 3–10x faster with 28 people in one chat over 69 days, and team bots let you share domain expertise; she later said multiplayer isn’t in the Grok Bot app yet, so for now collaborate through Slack."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Concrete techniques instead of “software factory”",
+          "url": "https://x.com/poteto/status/2130046873268334977",
+          "summary": "In what she calls her last word on “software factory,” Lauren shares a checklist from her AIE talk — codebase shape, static analysis, testing, formal methods, runtime checks, and CI feedback loops, with rules and skills only for real agent judgment — and says you can ask your agent to research and apply them so the codebase governs itself."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "TLA+ and Lean specs",
+          "url": "https://x.com/poteto/status/2130051332526489634",
+          "summary": "She says the team has started writing more TLA+ and Lean specs; keeping them in sync with the code is still hard, but they helped find and fix distributed-system bugs such as user notifications in Grok Bot."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Edit Pages from comments",
+          "url": "https://x.com/poteto/status/2130059882724499836",
+          "summary": "She retweeted that Grok Bot can now edit Pages from your comments: comment on any part of a report, memo, or dashboard and Bot makes the change, and Pages can pull live data from connected apps; she also suggested Pages to someone who wanted a bot to read Claude artifacts."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
