@@ -40,5 +40,51 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-07",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Your AI Character Sheet Only Needs 3 Views | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=OduE4dooKjA",
+        "video_id": "OduE4dooKjA",
+        "vertical": true,
+        "summary": "A short tip: a character sheet only needs a face close-up plus full-body front and back views, since packing in dozens of tiny views makes those details harder for the model to follow."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Stop Waiting for One Perfect AI Generation | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=Sol0jqivgWA",
+        "video_id": "Sol0jqivgWA",
+        "vertical": true,
+        "summary": "Treat AI video like a real shoot: generate several takes and keep the best moments from each, instead of waiting for one perfect generation to use from start to finish."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "This Newest AI Model Makes 45-Second Videos in One Shot (HappyWan)",
+        "url": "https://www.youtube.com/watch?v=u5Yb-ekL3hw",
+        "video_id": "u5Yb-ekL3hw",
+        "vertical": false,
+        "summary": "HappyWan, now the top model on Higgsfield Arena, makes 45 seconds of 1080p video from one prompt; this test runs it through fights, previz, camera moves, dialogue, dance, animation, and commercials, and compares it with Seedance 2.5 at about 2.5 times lower cost."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "Can This New Model Be The Future of AI Animation? (HappyWan)",
+        "url": "https://www.youtube.com/watch?v=FCz9mYuKmYM",
+        "video_id": "FCz9mYuKmYM",
+        "vertical": false,
+        "summary": "An animation-focused HappyWan test across 3D stories, anime fights, and hybrid 2.5D scenes, highlighting up to 45 seconds of 1080p in a single take at quality comparable to Seedance 2.5 and about 2.5 times lower cost."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "前Instagram Tech Lead揭密現在科技公司招人最看重什麼！AI時代工程師會失業嗎？｜What's Next? EP23 ft. 何婕 Jocelin｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=bZrNe0ubC80",
+        "video_id": "bZrNe0ubC80",
+        "vertical": false,
+        "summary": "In What's Next? EP23, former Instagram Tech Lead 何婕 Jocelin talks about what tech companies now look for when hiring and whether engineers will lose their jobs in the AI era."
+      }
+    ]
   }
 }
