@@ -1,0 +1,41 @@
+{
+  "date_hkt": "2026-12-09",
+  "youtube": {
+    "content_date_hkt": "2026-12-08",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "A Perfume Campaign From Just 2 Photos | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=hllED852jPc",
+        "video_id": "hllED852jPc",
+        "vertical": true,
+        "summary": "A short on building a perfume campaign from just two photos, one of your face and one of the bottle: generate a few campaign ideas, compare the framing, and pick the shot that keeps the face, product, and logo clear, which is handy for showing a client different directions."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "華裔廚師在紐約地鐵被毆打致死｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=jIjmrr4s-c4",
+        "video_id": "jIjmrr4s-c4",
+        "vertical": true,
+        "summary": "A news short on the case of a Chinese-American chef who was beaten to death on the New York subway."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "不想被AI淘汰的話，工程師應該加強哪些能力？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=cq7htqIKKWk",
+        "video_id": "cq7htqIKKWk",
+        "vertical": true,
+        "summary": "A course short asking which skills engineers should strengthen to avoid being replaced by AI, promoting former Meta Tech Lead 何婕’s course on moving from agentic coding to engineering leverage."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "黃仁勳閉門質詢253頁逐字稿全公開！從手機資安到晶片走私，NVIDIA風波何時才會平息？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=8FvYnXwkmUk",
+        "video_id": "8FvYnXwkmUk",
+        "vertical": false,
+        "summary": "Kelly goes through the newly released 253-page transcript of Jensen Huang’s closed-door congressional questioning, covering topics from phone security to chip smuggling, and asks when the NVIDIA controversy will settle."
+      }
+    ]
+  }
+}
