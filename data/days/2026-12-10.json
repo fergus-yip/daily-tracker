@@ -1,0 +1,50 @@
+{
+  "date_hkt": "2026-12-10",
+  "x": {
+    "pick_count_total": 6,
+    "watch_count": 6,
+    "trendy_count": 0,
+    "window_since": "2026-12-09 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Mini-retros when agents miss",
+          "url": "https://x.com/poteto/status/2130701222621679926",
+          "summary": "Lauren reposted @Vjeux saying that besides asking an agent to do things 100x faster, running a mini-retro whenever the agent doesn’t do what you expected lets one prompt investigate and fix the process; his example switched a slow Lean-to-Rust port to writing whole modules in one pass, quick type-checks in the edit loop, generated skeletons, a background gate, and agents that keep going until their share is done."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "13 engineering terms for coding agents",
+          "url": "https://x.com/poteto/status/2130746164744204491",
+          "summary": "Lauren reposted a Superlinear conversation collecting 13 engineering terms from her, swyx, and others, such as nine-patch, coyote time, golden testing, and “parse, don’t validate,” plus two skills for learning new concepts and a prompt for finding useful terms in your own coding-agent history."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "On-device next-prompt suggestions",
+          "url": "https://x.com/poteto/status/2130762596475404730",
+          "summary": "Lauren reposted that Grok Bot can now suggest your next prompt right in the keyboard, and the suggestions are generated on-device so they don’t use any of your plan’s tokens."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Grok Bot 1.10.0 rollout",
+          "url": "https://x.com/poteto/status/2130789964938203239",
+          "summary": "Lauren reposted the 1.10.0 rollout: bots with a custom picture now animate it while they work, inbox cleanup shows every suggested sender on one card so you can tick several, and connecting apps got clearer."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Engineers should move up to language design",
+          "url": "https://x.com/poteto/status/2130810986537885779",
+          "summary": "With a diagram, Lauren argues that product engineers and consumers with taste are merging because anyone can build, so engineers get more leverage by moving up to framework author, library maintainer, and language designer; she says she is creating a new programming language because the language you choose is a form of agent harness, and in a follow-up she says languages designed for agents to write and humans to understand without reading will need to be invented."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Claude Explore for shared artifacts",
+          "url": "https://x.com/felixrieseberg/status/2130750619686474144",
+          "summary": "Felix announces Explore, a new page in Claude (beta on web and desktop) for finding artifacts people share and making your own version, and says they’re starting work on user profiles so people can showcase their work."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
