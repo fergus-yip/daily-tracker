@@ -46,5 +46,43 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-09",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Fix Your AI Photo Before You Animate It | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=GIBAkdCIUIU",
+        "video_id": "GIBAkdCIUIU",
+        "vertical": true,
+        "summary": "A short on why a flaw in an AI photo carries straight into the animation, and what to compare in face shape, skin texture, and lighting before you choose the starting frame."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)",
+        "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
+        "video_id": "Lu8XtPFV2gw",
+        "vertical": false,
+        "summary": "A hands-on test of Nano Banana 3 on Higgsfield against Nano Banana Pro, Nano Banana 2.1, and GPT Image 2.6, covering editing, layer splits, relighting, and other image use cases."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "比特幣大跌讓52萬人爆倉！量子時代來臨，我們還能防禦資安攻擊嗎？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=rbWtO23fOY4",
+        "video_id": "rbWtO23fOY4",
+        "vertical": false,
+        "summary": "An explainer on the bitcoin selloff that liquidated about 520,000 traders, and whether quantum computing leaves a workable defense against security attacks."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "AI 連黎曼猜想都解開了，接下來幾年你該把時間花在哪？",
+        "url": "https://www.youtube.com/watch?v=lAeB3KZljss",
+        "video_id": "lAeB3KZljss",
+        "vertical": false,
+        "summary": "A plain-language look at how Anthropic mathematicians and Claude cracked the Riemann hypothesis, and where to spend your time next: decisions, steering AI, and real-world trust and experience."
+      }
+    ]
   }
 }
