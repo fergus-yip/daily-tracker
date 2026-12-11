@@ -1,0 +1,25 @@
+{
+  "date_hkt": "2026-12-11",
+  "youtube": {
+    "content_date_hkt": "2026-12-10",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Grok",
+        "title": "SpaceXSI for Local Government",
+        "url": "https://www.youtube.com/watch?v=0NLQWzSFz_k",
+        "video_id": "0NLQWzSFz_k",
+        "vertical": false,
+        "summary": "A workshop on how state and local government teams can use Grok Build and Grok Bot for code, 311 requests, public records, and permits."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Introducing Happy WAN | Cinematic AI Video on Higgsfield",
+        "url": "https://www.youtube.com/watch?v=wFzzabfxwIo",
+        "video_id": "wFzzabfxwIo",
+        "vertical": true,
+        "summary": "Higgsfield introduces Happy WAN for cinematic action, animation, CGI, and VFX, including editing a scene in context, changing lighting, and making motion graphics."
+      }
+    ]
+  }
+}
