@@ -1,5 +1,28 @@
 {
   "date_hkt": "2026-12-11",
+  "x": {
+    "pick_count_total": 2,
+    "watch_count": 2,
+    "trendy_count": 0,
+    "window_since": "2026-12-10 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Grok Bot on Apple Watch",
+          "url": "https://x.com/poteto/status/2131151112724250905",
+          "summary": "Lauren suggests trying Grok Bot on your Apple Watch, quoting the @bot announcement that Grok Bot is now on Apple Watch."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Agents struggle more with greenfield",
+          "url": "https://x.com/poteto/status/2131171538686931271",
+          "summary": "Lauren says agents struggle more with greenfield work beyond demo-grade code, because it takes more skill from the human to design an architecture that lets agents work autonomously without review, while older brownfield codebases are often easier because they already have established patterns, lint rules, and tests."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-10",
     "pick_count": 2,
