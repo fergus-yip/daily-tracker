@@ -1,0 +1,41 @@
+{
+  "date_hkt": "2026-12-12",
+  "youtube": {
+    "content_date_hkt": "2026-12-11",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "4 Happy WAN Features You Need to See | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=QTmuqcT-RuA",
+        "video_id": "QTmuqcT-RuA",
+        "vertical": true,
+        "summary": "A short rundown of four Happy WAN features on Higgsfield: 45-second scenes in one generation, camera movement, action scenes, and animation."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "The Only AI Marketing Guide You Need For 2027",
+        "url": "https://www.youtube.com/watch?v=YnBVXy-RTaQ",
+        "video_id": "YnBVXy-RTaQ",
+        "vertical": false,
+        "summary": "Builds a streetwear brand from scratch in one Claude chat with Higgsfield MCP, from the logo and brand book through a 100-piece collection, then uses HappyWan for UGC and trend videos and puts the result on a live store."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Nano Banana 3 Is Here | Layers, Masked Editing & SVG",
+        "url": "https://www.youtube.com/watch?v=-NfWJ7vLReA",
+        "video_id": "-NfWJ7vLReA",
+        "vertical": true,
+        "summary": "Nano Banana 3 is now on Higgsfield, with masked editing for selected details, layer separation, SVG editing for vector artwork, and cinematic image generation."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "訪談的事前工作其實很多⋯我都怎麼準備？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=SjNM3unPdUw",
+        "video_id": "SjNM3unPdUw",
+        "vertical": true,
+        "summary": "A short on how she prepares interviews by keeping book notes, pre-interview records, and outlines together in Obsidian, using backlinks and Web Clipper so the research stays reusable."
+      }
+    ]
+  }
+}
