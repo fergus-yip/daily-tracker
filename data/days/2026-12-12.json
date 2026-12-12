@@ -1,5 +1,46 @@
 {
   "date_hkt": "2026-12-12",
+  "x": {
+    "pick_count_total": 5,
+    "watch_count": 5,
+    "trendy_count": 0,
+    "window_since": "2026-12-11 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Libraries may stay internal",
+          "url": "https://x.com/poteto/status/2131239705173799002",
+          "summary": "Lauren thinks libraries and frameworks will still be needed, often kept internal, as engineers move down the stack to run platforms while designers, PMs, and others build the products."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Software factories as code",
+          "url": "https://x.com/poteto/status/2131281895103385616",
+          "summary": "She shared a QR code to a satirical diagram of an enterprise software factory, where agents, RFCs, and governance pile up, the net output is one potato, and the actual product stays blocked."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Software factories discussion",
+          "url": "https://x.com/poteto/status/2131413123383144784",
+          "summary": "Lauren retweeted mattyp’s roughly 90-minute discussion with her on software factories, covering the future of engineering, taste, verification at scale, DevEx, and shipping at 85%."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Point and bot",
+          "url": "https://x.com/poteto/status/2131446661243396567",
+          "summary": "Grok Bot can be pointed at anything on your screen, such as a Slack thread, a table in a sheet, or a day on your calendar, so you can ask about it without switching apps."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Explore not in the EU or UK yet",
+          "url": "https://x.com/felixrieseberg/status/2131482650611454274",
+          "summary": "Felix said Explore is still unavailable in the EU and UK because they are still implementing country-specific regulations."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-11",
     "pick_count": 4,
