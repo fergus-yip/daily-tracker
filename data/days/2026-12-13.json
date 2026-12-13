@@ -1,0 +1,25 @@
+{
+  "date_hkt": "2026-12-13",
+  "youtube": {
+    "content_date_hkt": "2026-12-12",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Gary Chen",
+        "title": "我最近最愛的 3 隻 Grok Bot，進階玩法一次分享",
+        "url": "https://www.youtube.com/watch?v=E13hO2u29wA",
+        "video_id": "E13hO2u29wA",
+        "vertical": false,
+        "summary": "Gary walks through three Grok Bots he uses most: MetaBot for building higher-quality bots, an AI product manager that reads data every two days and hands work to Codex and Claude Code, and a decision advisor that weighs big choices by expected value."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "Astra 6.3 拯救了 OpenAI，為什麼我又想用回 Codex 了？",
+        "url": "https://www.youtube.com/watch?v=XUHZnUieOqA",
+        "video_id": "XUHZnUieOqA",
+        "vertical": false,
+        "summary": "After developers panned Astra 6.2 and Sam Altman apologized, Gary checks GPT-6.3 Astra’s benchmarks, cost, and speed, plus community 3D scenes and simulations and his own tests, to see whether the old problems were fixed."
+      }
+    ]
+  }
+}
