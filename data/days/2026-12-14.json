@@ -1,0 +1,25 @@
+{
+  "date_hkt": "2026-12-14",
+  "youtube": {
+    "content_date_hkt": "2026-12-13",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "3-Step Workflow To Make AI Short Drama (Full Tutorial)",
+        "url": "https://www.youtube.com/watch?v=yDzqnHNQuXI",
+        "video_id": "yDzqnHNQuXI",
+        "vertical": false,
+        "summary": "A 14:44 tutorial showing how to make three AI short dramas with Higgsfield's new Short Drama Studio in Claude, plus three ways people are monetizing them."
+      },
+      {
+        "channel": "阿豬 Ah Ju",
+        "title": "課金實測 AI 指南｜5 大主流 AI，日常生活應該點揀？",
+        "url": "https://www.youtube.com/watch?v=ufNWdp5wGBg",
+        "video_id": "ufNWdp5wGBg",
+        "vertical": false,
+        "summary": "A 22:04 hands-on test of ChatGPT, Claude, Gemini, Grok, and Muse for everyday use, with Ah Ju's take on which one is worth paying for if you can only subscribe to one."
+      }
+    ]
+  }
+}
