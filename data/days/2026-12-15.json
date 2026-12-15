@@ -1,0 +1,50 @@
+{
+  "date_hkt": "2026-12-15",
+  "x": {
+    "pick_count_total": 6,
+    "watch_count": 6,
+    "trendy_count": 0,
+    "window_since": "2026-12-14 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "/reframe and /sharpen for better prompts",
+          "url": "https://x.com/poteto/status/2132280461514924209",
+          "summary": "Replying to someone asking which skills she meant, Lauren says /reframe and /sharpen are good for improving your prompts, and links the pstack skills."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Let agents teach you the prerequisites",
+          "url": "https://x.com/poteto/status/2132284194713960710",
+          "summary": "Lauren says you can use agents to teach you anything in the way your brain learns best, starting from the prerequisites you don’t have yet."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "More words make the vision clearer",
+          "url": "https://x.com/poteto/status/2132371862160347289",
+          "summary": "Clarifying her “learn more words” comment, Lauren says knowing more terms helps you describe what you want, for example saying “diegetic UI” instead of “I don’t like this UI, there’s too much stuff on the screen.”"
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Film a move and put it in the game",
+          "url": "https://x.com/poteto/status/2132372676937421277",
+          "summary": "Replying to a clip of xQc filming a dodge roll on webcam and telling Codex to put it in his game, Lauren calls it a 500 IQ move she might steal."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Don’t prompt so specifically that the model stops cooking",
+          "url": "https://x.com/poteto/status/2132373899623178489",
+          "summary": "Lauren says engineers can have a curse of knowledge and sometimes prompt too specifically, which stops the model from cooking, replying to xQc’s point that not knowing the limits can be an advantage."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Custom home screen widgets as micro apps",
+          "url": "https://x.com/felixrieseberg/status/2132543405255479584",
+          "summary": "Felix points to Claude’s beta on iOS and Android for making custom home screen widgets from a description, and says he uses them as little micro apps."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
