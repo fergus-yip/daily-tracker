@@ -46,5 +46,51 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-14",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Skip Writing the Script for Your AI Short Drama | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=EO2SaJurFGI",
+        "video_id": "EO2SaJurFGI",
+        "vertical": true,
+        "summary": "Short Drama Studio writes the script from a single request describing the story and the lines you want, shown here with a wolf episode in the Higgsfield Cinematic look."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Why Brands Put Products in AI Short Dramas | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=vSxrPMlJjeA",
+        "video_id": "vSxrPMlJjeA",
+        "vertical": true,
+        "summary": "Brands pay to place products inside AI short dramas because viewers skip regular ads but watch these through for the story, and one US skincare brand is hiring creators at $2,500–$3,000 a month plus bonuses."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Sell the Next Episode of Your AI Short Drama | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=gGuF5d2yqkk",
+        "video_id": "gGuF5d2yqkk",
+        "vertical": true,
+        "summary": "Keep episode one free to pull viewers in from Reels, TikTok and Shorts, then make later episodes members-only, a model one series uses alongside a roughly $6 early-access pass for the whole season."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "How To Make Cheaper AI Animation Using Blender (Full Scene Breakdown)",
+        "url": "https://www.youtube.com/watch?v=rRql8l-XNBI",
+        "video_id": "rRql8l-XNBI",
+        "vertical": false,
+        "summary": "A full breakdown builds a one-minute animated car chase with Claude, SOUL 2.0, a Blender previs and Seedance 2.5 Draft Mode, then compares the same shots in HappyWan, finishing at 2,832 credits instead of 7,424."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "紐約亞裔廚師遭圍毆致死，從未成年犯罪到種族爭議，大家到底在吵什麼？聊聊我的看法！｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=ihfTymxZ-XE",
+        "video_id": "ihfTymxZ-XE",
+        "vertical": false,
+        "summary": "Kelly gives her take on the debate around the fatal group beating of an Asian chef in New York, from juvenile crime to the racial controversy."
+      }
+    ]
   }
 }
