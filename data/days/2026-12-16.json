@@ -1,0 +1,44 @@
+{
+  "date_hkt": "2026-12-16",
+  "x": {
+    "pick_count_total": 5,
+    "watch_count": 5,
+    "trendy_count": 0,
+    "window_since": "2026-12-15 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Build and deploy apps with Grok Bot",
+          "url": "https://x.com/poteto/status/2132685573051843012",
+          "summary": "Lauren quotes @bot’s update that Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Redesign review when agents write the code",
+          "url": "https://x.com/poteto/status/2132686599775539602",
+          "summary": "Lauren reposted @build’s guide on redesigning the development process so review can scale when agents write most of the code, covering codebase patterns, verification paths, and mechanical checks."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Recap of Lauren’s agent-building stream",
+          "url": "https://x.com/poteto/status/2132903442490527817",
+          "summary": "Lauren reposted a 20-point recap of her 4.5-hour stream, including naming agents and giving each a job, handing work to a specialist, asking for the short version, saving swarms for parallel work, and ending the day with a handoff note."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Frameworks built for agents",
+          "url": "https://x.com/poteto/status/2132930086185877951",
+          "summary": "Adding “frameworks” to her thread on a programming language as an agent harness, Lauren quotes the Talos Engine launch, a Rust game engine designed around how AI agents build and test games."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Routines now run as repeatable scripts",
+          "url": "https://x.com/poteto/status/2132948132262727718",
+          "summary": "Lauren quotes @bot’s note that code mode turns routines into repeatable scripts, so they run twice as fast and use 30% fewer tokens on complex tasks."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
