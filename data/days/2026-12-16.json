@@ -40,5 +40,35 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-15",
+    "pick_count": 3,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Introducing Kling 4.5 Preview | 45-Second AI Video on Higgsfield",
+        "url": "https://www.youtube.com/watch?v=pIOWIMgs_tM",
+        "video_id": "pIOWIMgs_tM",
+        "vertical": true,
+        "summary": "Higgsfield introduces Kling 4.5 Preview, which can generate 45 seconds of AI video in one go, with expressive animation, weighted motion, close-up acting, and consistent characters."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "聊聊為什麼會有人覺得穿藏族傳統服飾拍照不妥？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=BxbE_C0WMU8",
+        "video_id": "BxbE_C0WMU8",
+        "vertical": true,
+        "summary": "Kelly talks through why some people think photos in Tibetan traditional dress are inappropriate, including the idea of consuming an exotic aesthetic."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "網紅、素人都想做Podcast，現在進場還有機會嗎？Firstory創辦人揭密：創作者如何靠 Podcast 變現？｜What's Next? EP24 ft. Kirk｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=e0aGjC3D1GI",
+        "video_id": "e0aGjC3D1GI",
+        "vertical": false,
+        "summary": "In What's Next? EP24, Kelly talks with Firstory founder Kirk about whether now is still a good time to start a podcast and how creators make money from it."
+      }
+    ]
   }
 }
