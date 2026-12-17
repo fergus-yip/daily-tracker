@@ -22,5 +22,51 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-16",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Grok",
+        "title": "Watch the web with Grok Bot and Exa",
+        "url": "https://www.youtube.com/watch?v=_oOeV5erwKo",
+        "video_id": "_oOeV5erwKo",
+        "vertical": false,
+        "summary": "A 36-minute workshop where SpaceXSI’s Akshaya Dinesh and Exa’s Shyam Kumar show the Exa plugin bringing deep web research into Grok Bot, with live playbooks for acquisition monitoring, financial due diligence, and recruiting."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "Is Kling 4.5 The Best Model For AI Animation?",
+        "url": "https://www.youtube.com/watch?v=CfXDb4IO4FY",
+        "video_id": "CfXDb4IO4FY",
+        "vertical": false,
+        "summary": "Higgsfield tests Kling 4.5, which can generate up to 45 seconds of Full HD video in one go, across 12 anime, 2D, 3D, and hybrid scenes, almost all made from text alone."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "Kling 4.5 Preview for AI Animation | Anime Scene Breakdown",
+        "url": "https://www.youtube.com/watch?v=kePXEj5mfl0",
+        "video_id": "kePXEj5mfl0",
+        "vertical": true,
+        "summary": "Amina breaks down an anime table-soccer scene made with Kling 4.5 Preview, from impact frames to squash and stretch."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "AI教學這麼多，到底該從哪裡開始？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=TXzerRXKeno",
+        "video_id": "TXzerRXKeno",
+        "vertical": true,
+        "summary": "Kelly introduces 知識衛星’s AI學院 and a skills check for figuring out where to start when there are too many AI tutorials, laid out as a six-level course path."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "七分鐘看完 Skydive",
+        "url": "https://www.youtube.com/watch?v=DCxDZ84WR0U",
+        "video_id": "DCxDZ84WR0U",
+        "vertical": false,
+        "summary": "Gary explains OpenAI’s Skydive, which lets you control a Mac by voice and is described as up to 26 times faster than earlier AI computer use, and which tasks are worth its token cost."
+      }
+    ]
   }
 }
