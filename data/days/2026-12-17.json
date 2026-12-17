@@ -1,0 +1,26 @@
+{
+  "date_hkt": "2026-12-17",
+  "x": {
+    "pick_count_total": 2,
+    "watch_count": 2,
+    "trendy_count": 0,
+    "window_since": "2026-12-16 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Embrace the slop",
+          "url": "https://x.com/poteto/status/2132991639727849748",
+          "summary": "Lauren suggests using agents like speedpainting: have them swarm a few rough prototypes and variations, and for maximum variety ask them to list the 10 most common ways people design something, ignore all of them, and build 5 rough throwaway prototypes as far from those defaults and from each other as possible, behind one switcher, so you can mine the weird ones and refine what works."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Grok Bot can buy tickets in one click",
+          "url": "https://x.com/poteto/status/2133261333084975430",
+          "summary": "Lauren reposted @bot’s update that Grok Bot can now buy tickets in one click and find movies, concerts, games, and shows near you."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
