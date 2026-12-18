@@ -28,5 +28,51 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-17",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Is Meta's New Al Model a Game Changer? (Muse Video 2)",
+        "url": "https://www.youtube.com/watch?v=je1PIfKceO4",
+        "video_id": "je1PIfKceO4",
+        "vertical": false,
+        "summary": "Higgsfield runs a broad test of Meta's Muse Video 2 across cinema, animation, graphics, TV, short drama, commercials, and social media, and also covers the new image model and how to prompt it."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Ultimate AI Filmmaking Workshop By Higgsfield AI",
+        "url": "https://www.youtube.com/watch?v=38f14vHSCFo",
+        "video_id": "38f14vHSCFo",
+        "vertical": false,
+        "summary": "Higgsfield's first AI filmmaking workshop shares what the team learned making its $2 million AI film, then builds a cinematic scene from scratch."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "We Tested Meta's New Video Model For AI Animation (Muse Video 2)",
+        "url": "https://www.youtube.com/watch?v=dBxBgkrTxh8",
+        "video_id": "dBxBgkrTxh8",
+        "vertical": false,
+        "summary": "Higgsfield tests Muse Video 2 across eight anime and 2D scenes, from reference-driven anime fights to a 30-second pastel basketball game generated from text alone."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "AI也能做逆向工程？付費軟體都要失業了？實測開源工具Reverse Engineer Anything！｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=VVCgjw15iws",
+        "video_id": "VVCgjw15iws",
+        "vertical": false,
+        "summary": "Kelly tries the open-source tool Reverse Engineer Anything and asks whether AI reverse engineering could put paid software out of a job."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "為什麼 Anthropic 工程師不再打造 AI Agent 了",
+        "url": "https://www.youtube.com/watch?v=n_dhqjyCb-U",
+        "video_id": "n_dhqjyCb-U",
+        "vertical": false,
+        "summary": "Gary argues most people need one agent with the right skills rather than a multi-agent setup, and explains when splitting agents is worth it."
+      }
+    ]
   }
 }
