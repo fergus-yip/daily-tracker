@@ -1,0 +1,32 @@
+{
+  "date_hkt": "2026-12-18",
+  "x": {
+    "pick_count_total": 3,
+    "watch_count": 3,
+    "trendy_count": 0,
+    "window_since": "2026-12-17 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Counting PRs as a signal, not a goal",
+          "url": "https://x.com/poteto/status/2133398629218210138",
+          "summary": "Lauren says counting PRs and commits isn't the goal, but it's a useful proxy for engineering leaders to ask why outliers ship more high-quality work, and that the capacity to ship many high-quality PRs unlocks ambitious projects like one engineer rewriting an entire app into a new language."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "150+ new Grok Bot connectors",
+          "url": "https://x.com/poteto/status/2133708933441413146",
+          "summary": "Lauren reposted @bot's update that Grok Bot added 150+ new connectors this month, and that you can connect your entire Google Workspace or Microsoft 365 account in one click."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Anthropic's early scientific discoveries corpus",
+          "url": "https://x.com/felixrieseberg/status/2133611375138377888",
+          "summary": "Felix says Anthropic is releasing a large corpus of early scientific discoveries made there, such as early signs that there may be more letters in the genetic alphabet than previously thought."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
