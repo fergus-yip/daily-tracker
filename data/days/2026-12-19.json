@@ -1,0 +1,25 @@
+{
+  "date_hkt": "2026-12-19",
+  "youtube": {
+    "content_date_hkt": "2026-12-18",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "AI Anime With Up to 6 References | Kling 4.5 on Higgsfield",
+        "url": "https://www.youtube.com/watch?v=PTlgLtYLaeY",
+        "video_id": "PTlgLtYLaeY",
+        "vertical": true,
+        "summary": "A 31-second short on Kling 4.5 reference-to-video, now live on Higgsfield, which takes up to 6 references such as characters, props, and a location for AI anime."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "AI Animation in 4K: Full Action Scene Breakdown (HappyWan 4K)",
+        "url": "https://www.youtube.com/watch?v=Bp54xQIiUFY",
+        "video_id": "Bp54xQIiUFY",
+        "vertical": false,
+        "summary": "A 21-minute breakdown of a Christmas action scene, Santa and his fanged reindeer against a giant sea monster, made with HappyWan’s native 4K and 10-bit color, including asset design in Soul 2.0 and a 1080p versus 4K comparison."
+      }
+    ]
+  }
+}
