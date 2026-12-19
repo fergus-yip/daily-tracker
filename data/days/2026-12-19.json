@@ -1,5 +1,28 @@
 {
   "date_hkt": "2026-12-19",
+  "x": {
+    "pick_count_total": 2,
+    "watch_count": 2,
+    "trendy_count": 0,
+    "window_since": "2026-12-18 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Talk to your bots anywhere, including CarPlay",
+          "url": "https://x.com/poteto/status/2133977929516569068",
+          "summary": "Lauren says you can talk to your bots on Windows, Mac, Linux, iOS, Android, Apple Watch, in a Tesla, or in a car with CarPlay, quoting the update that Grok Bot now works with Apple CarPlay."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Cloud Agents can build and test iOS apps on a Mac",
+          "url": "https://x.com/poteto/status/2134054287609352525",
+          "summary": "Lauren reposted @build’s note that Grok Build now has a Mac, so Cloud Agents can run in parallel across every OS, build iOS apps in Xcode, test them in the Simulator, and record demos for pull requests."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-18",
     "pick_count": 2,
