@@ -1,5 +1,22 @@
 {
   "date_hkt": "2026-12-20",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-12-19 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Agents write the code, humans still understand it",
+          "url": "https://x.com/poteto/status/2134411245658964424",
+          "summary": "Replying to Peter Yang, Lauren says her vision is that agents will write all the code and humans won't need to read most of it, but will still understand it deeply, and that the code will be secure, fast, and correct."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-19",
     "pick_count": 4,
