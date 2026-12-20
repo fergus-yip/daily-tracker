@@ -1,0 +1,41 @@
+{
+  "date_hkt": "2026-12-20",
+  "youtube": {
+    "content_date_hkt": "2026-12-19",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Seedance 2.6 and 2.6 Flash Are Live on Higgsfield",
+        "url": "https://www.youtube.com/watch?v=KwTIzaOVReI",
+        "video_id": "KwTIzaOVReI",
+        "vertical": true,
+        "summary": "A 42-second short announcing that Seedance 2.6 and Seedance 2.6 Flash are live on Higgsfield, with stable motion in fast action, acting directed with a 3D rig, precise camera control, and up to 50 references for consistent characters."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "RUN:TIME Sakuga | $200,000 Prize Pool, 23 Winners",
+        "url": "https://www.youtube.com/watch?v=oSS64ch_Azc",
+        "video_id": "oSS64ch_Azc",
+        "vertical": true,
+        "summary": "A 36-second promo for the RUN:TIME Sakuga animation contest: a $200,000 prize pool and 23 winners, any animation style, 45 to 90 seconds, unlimited entries, with one rule to put something yellow on screen."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "Muse Video 2 for AI Animation | 2D & Anime Test",
+        "url": "https://www.youtube.com/watch?v=-_eD9ca5Gvc",
+        "video_id": "-_eD9ca5Gvc",
+        "vertical": true,
+        "summary": "A 32-second short testing Meta's Muse Video 2.0, now on Higgsfield, for AI animation in 2D and anime styles."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "用 AI，你不只得瘋，還得愛妄想",
+        "url": "https://www.youtube.com/watch?v=OBgKYId_YdY",
+        "video_id": "OBgKYId_YdY",
+        "vertical": false,
+        "summary": "An 11-minute breakdown of \"delusional\" prompt wording that pushes AI past small tweaks, covering why it works, three ways to write it, how to verify results so the AI does not cheat, and which tasks are worth that approach."
+      }
+    ]
+  }
+}
