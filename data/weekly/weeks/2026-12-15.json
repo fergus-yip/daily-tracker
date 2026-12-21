@@ -1,0 +1,21 @@
+{
+  "week_start_hkt": "2026-12-15",
+  "week_end_hkt": "2026-12-21",
+  "scanned_at_hkt": "2026-12-21T08:16:08+08:00",
+  "sources": {
+    "launches": {
+      "source": "launch-video-tracker",
+      "videos": [
+        {
+          "channel": "Dyson",
+          "title": "Supreme/Dyson V12 Detect™ vacuum",
+          "summary": "Dyson's “Coming soon” teaser for the Supreme/Dyson V12 Detect, a limited-edition all-red version of the cordless V12 Detect made with Supreme for its Fall/Winter 2026 season, with Supreme branding on the dustbin.",
+          "url": "https://www.youtube.com/watch?v=REgAxgMiK6o",
+          "published_hkt": "2026-12-16",
+          "video_id": "REgAxgMiK6o",
+          "vertical": true
+        }
+      ]
+    }
+  }
+}
