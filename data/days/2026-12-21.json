@@ -1,0 +1,25 @@
+{
+  "date_hkt": "2026-12-21",
+  "youtube": {
+    "content_date_hkt": "2026-12-20",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "I Tested Astra 6.3 + Blender For AI Videos (Insane Results)",
+        "url": "https://www.youtube.com/watch?v=sc4sUCCUKFk",
+        "video_id": "sc4sUCCUKFk",
+        "vertical": false,
+        "summary": "A 29-minute tutorial where ChatGPT 6.3 Astra builds the shot blocking in Blender and Happy Wan renders the final video, walking through six camera moves such as seamless orbit transitions, an arrow tracking shot, and a one-take fantasy trailer, with the camera path, framing, and timing set before spending credits."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Introducing Anime Studio | Unlimited for up to 14 Days",
+        "url": "https://www.youtube.com/watch?v=ogegl6S9Kc4",
+        "video_id": "ogegl6S9Kc4",
+        "vertical": true,
+        "summary": "A 71-second intro to Anime Studio, unlimited for up to 14 days, for designing anime characters, shaping the story, and directing each scene, with up to 45 seconds in 1080p, up to 10 references, 30+ anime styles, and Claude control through Higgsfield MCP."
+      }
+    ]
+  }
+}
