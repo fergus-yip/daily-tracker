@@ -1,5 +1,22 @@
 {
   "date_hkt": "2026-12-21",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-12-20 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Tell your agent to \"shift left\"",
+          "url": "https://x.com/poteto/status/2134680206749352047",
+          "summary": "Lauren's tip: whenever you catch yourself correcting your agent, tell it to \"shift left\", meaning it should move checks earlier in its workflow so the same mistake gets caught before you have to fix it again."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-20",
     "pick_count": 2,
