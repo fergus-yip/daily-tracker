@@ -1,0 +1,41 @@
+{
+  "date_hkt": "2026-12-23",
+  "youtube": {
+    "content_date_hkt": "2026-12-22",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Higgsfield x Claude Opus 5.6 for Meta Ads | Muse Video 2",
+        "url": "https://www.youtube.com/watch?v=FSIoNTgsoM8",
+        "video_id": "FSIoNTgsoM8",
+        "vertical": true,
+        "summary": "A 69-second short on Claude Opus 5.6 with Higgsfield MCP and Muse Video 2, turning a product into Meta ad creatives, then launching the campaign, testing each creative, and scaling the winners."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "GPT-Ada | #1 for Code to Video on Higgsfield Arena",
+        "url": "https://www.youtube.com/watch?v=gdy1ziOBVvQ",
+        "video_id": "gdy1ziOBVvQ",
+        "vertical": true,
+        "summary": "A 73-second short introducing GPT-Ada, ranked #1 for code-to-video on Higgsfield Arena, for building games, VFX, short films, and motion design in code."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+        "url": "https://www.youtube.com/watch?v=yoMTeGlYce4",
+        "video_id": "yoMTeGlYce4",
+        "vertical": false,
+        "summary": "A 21-minute side-by-side test of OpenAI’s GPT-Ada and Claude Fable 5.2, covering code-built videos, a Blender short film, a 4K car commercial, games, After Effects VFX, and Houdini destruction."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "How To Make Epic Anime Using AI (Full Tutorial)",
+        "url": "https://www.youtube.com/watch?v=LFxKd0FbuQ4",
+        "video_id": "LFxKd0FbuQ4",
+        "vertical": false,
+        "summary": "A 23-minute tutorial that plays the anime short The Iron String, then shows how it was made: character sheets in Soul 2.0 with Claude, five scenes in Anime Studio, and the final cut."
+      }
+    ]
+  }
+}
