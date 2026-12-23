@@ -1,5 +1,28 @@
 {
   "date_hkt": "2026-12-23",
+  "x": {
+    "pick_count_total": 2,
+    "watch_count": 2,
+    "trendy_count": 0,
+    "window_since": "2026-12-22 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Talk to Grok Bot in iMessage",
+          "url": "https://x.com/poteto/status/2135437741777150198",
+          "summary": "Lauren quotes @bot's announcement that Grok Bot is now in iMessage, so you can text your Bot directly or have it join group chats with your friends."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Microsoft Rocketbox for game characters",
+          "url": "https://x.com/felixrieseberg/status/2135253310651175345",
+          "summary": "Asked whether the people in his open-world demo came from a rigged character base, Felix says he started from Microsoft's MIT-licensed Rocketbox library of 115 rigged avatars, and Claude then improved details like clothing and hair."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-22",
     "pick_count": 4,
