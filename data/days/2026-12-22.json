@@ -1,0 +1,25 @@
+{
+  "date_hkt": "2026-12-22",
+  "youtube": {
+    "content_date_hkt": "2026-12-21",
+    "pick_count": 2,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "ITOKIRI Breakdown | How To Make Insane AI Anime Using Kling 4.5",
+        "url": "https://www.youtube.com/watch?v=_pCSCiFnKPg",
+        "video_id": "_pCSCiFnKPg",
+        "vertical": false,
+        "summary": "A scene-by-scene breakdown of the 4-minute anime ITOKIRI, made with Kling 4.5 inside ChatGPT through Higgsfield MCP. It covers the first prompt, fixes for bad takes, keeping a character consistent, directing voices and acting, and building sword fights, plus what the whole film cost in credits."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "公司業績創新高，唯獨你的年終沒有漲？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=EClE3btISPk",
+        "video_id": "EClE3btISPk",
+        "vertical": true,
+        "summary": "Kelly asks why a company's results can hit a record while your year-end bonus stays flat. The description promotes the 超級數字力 finance course."
+      }
+    ]
+  }
+}
