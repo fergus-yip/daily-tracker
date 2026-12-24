@@ -1,5 +1,22 @@
 {
   "date_hkt": "2026-12-24",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-12-23 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "React Compiler perf wins",
+          "url": "https://x.com/poteto/status/2135542800871788672",
+          "summary": "Replying to a thread about the Oxc React Compiler becoming the official React Compiler, Lauren says it had some downtime but is back, and shares a chart of recent performance wins: compile and lint runs are roughly 1.5x to 5.9x faster on most benchmarks (much more on a few pathological cases), and memory use is down 41% to 100%."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-23",
     "pick_count": 5,
