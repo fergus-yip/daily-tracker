@@ -1,0 +1,49 @@
+{
+  "date_hkt": "2026-12-24",
+  "youtube": {
+    "content_date_hkt": "2026-12-23",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Grok",
+        "title": "What's new in Grok Bot #4",
+        "url": "https://www.youtube.com/watch?v=xl8e_5ukUZc",
+        "video_id": "xl8e_5ukUZc",
+        "vertical": false,
+        "summary": "A 43-minute workshop where SpaceXSI’s product and engineering team walks through new Grok Bot capabilities across live web apps, Apple Watch and CarPlay, Pages, and event-driven routines."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "How to Make Your Own Anime with Kling 4.5 in Higgsfield Anime Studio",
+        "url": "https://www.youtube.com/watch?v=tDh8Tsm9Qws",
+        "video_id": "tDh8Tsm9Qws",
+        "vertical": true,
+        "summary": "A 1:25 short on making your own anime in Higgsfield Anime Studio with Kling 4.5, from uploading a photo and picking a character and style to describing the scene and generating it."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Our $2 Million AI Filmmaking Workflow | Free 6-Hour Masterclass",
+        "url": "https://www.youtube.com/watch?v=7PG_z45KMiA",
+        "video_id": "7PG_z45KMiA",
+        "vertical": true,
+        "summary": "A 58-second short offering a free six-hour masterclass of the AI filmmaking workflow Higgsfield says it spent $2 million developing."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "Can AI Finally Make Real Anime?",
+        "url": "https://www.youtube.com/watch?v=vcQRGKdq1wE",
+        "video_id": "vcQRGKdq1wE",
+        "vertical": false,
+        "summary": "A 19-minute test of Kling 4.5 across three anime scenes, a slice-of-life montage, a magic duel, and an action chase, from Soul 2.0 character sheets and locations to the final shots, plus how to clean up morphing."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "2026財務總結：我最新的資產配置、投資哲學、總資產是成長還是縮水？｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=LrTMan51gBk",
+        "video_id": "LrTMan51gBk",
+        "vertical": false,
+        "summary": "A 16-minute 2026 finance review in which Kelly walks through her latest asset allocation, her investing philosophy, and whether her total assets grew or shrank."
+      }
+    ]
+  }
+}
