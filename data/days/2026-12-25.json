@@ -22,5 +22,51 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-24",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "This AI Model Makes The Most Cinematic AI Films I've Ever Seen (Muse Video 2 Tutorial)",
+        "url": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+        "video_id": "s2-LIwEI2cQ",
+        "vertical": false,
+        "summary": "A 19-minute tutorial on making a cinematic AI film trailer in one Claude chat with Meta’s Muse Video 2, from the project bible and scene generation through continuity, camera control, the cut, and sound."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Can’t Prompt a Camera Move? Use Gray Boxes | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=lsap0vRYUVY",
+        "video_id": "lsap0vRYUVY",
+        "vertical": true,
+        "summary": "A short on getting a low-to-rising follow orbit by blocking the shot as a gray-box previs in Blender and feeding that clip to the video model, after prompting alone kept missing the move."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "I Shot This AI Scene by Moving My Phone | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=MaDwlxOM2I0",
+        "video_id": "MaDwlxOM2I0",
+        "vertical": true,
+        "summary": "A short on linking a phone to a gray-box Blender scene so moving the phone drives a handheld previs camera, and the finished AI scene keeps that energy."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "40 Tries Failed. One Simple Map Fixed It | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=UMMc5heNPC0",
+        "video_id": "UMMc5heNPC0",
+        "vertical": true,
+        "summary": "A short on fixing a camera move that failed about 40 prompt tries by turning the location into a simple top-down map in Claude and describing the path like a clock."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "Meta Muse實際使用心得！4個超推薦的用法、3 個使用陷阱，新手一定要看！｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=S7yJYEdZECA",
+        "video_id": "S7yJYEdZECA",
+        "vertical": false,
+        "summary": "A 14-minute hands-on review of Meta Muse, covering four recommended uses and three traps beginners should watch for."
+      }
+    ]
   }
 }
