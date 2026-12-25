@@ -1,0 +1,26 @@
+{
+  "date_hkt": "2026-12-25",
+  "x": {
+    "pick_count_total": 2,
+    "watch_count": 2,
+    "trendy_count": 0,
+    "window_since": "2026-12-24 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Tractors, scythes, and better software",
+          "url": "https://x.com/poteto/status/2135926240011817284",
+          "summary": "Quoting a senior engineer who says using AI to generate code means losing control and getting worse as an engineer, Lauren says that take is common among craftsmen facing identity loss, but people with tractors outperform one expert with a scythe, and agents are a chance to rewrite the world's software to much higher quality, which will need new languages, more testing and verification, and lots of agents."
+        },
+        {
+          "handle": "felixrieseberg",
+          "short_title": "Opus 5.6 cozy camper scene",
+          "url": "https://x.com/felixrieseberg/status/2136076833296933080",
+          "summary": "Felix says Opus 5.6's grasp of tone mapping and materials is really strong, and shares a cozy scene rendered in real time in the browser where you can drive the van somewhere else and camp there."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
