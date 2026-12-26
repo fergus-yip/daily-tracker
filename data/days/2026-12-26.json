@@ -16,5 +16,51 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-25",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Stop Editing the Same AI Image Over and Over | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=J8kNw3NHAbg",
+        "video_id": "J8kNw3NHAbg",
+        "vertical": true,
+        "summary": "A short showing that stacking five edits on the same AI image ruins the face texture and later shot-to-shot consistency, and that each new edit should start again from the original image."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Why Everyone Can Tell Your Shot Is AI | Higgsfield",
+        "url": "https://www.youtube.com/watch?v=PRBXqeD6o6I",
+        "video_id": "PRBXqeD6o6I",
+        "vertical": true,
+        "summary": "A short on the tells that make a frame look AI — neon cyberpunk styling, odd lighting, and shiny plastic skin — compared with a cleaner cinematic frame that has better light, composition, and depth."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Higgsfield API Christmas Sale | Up to 55% Off",
+        "url": "https://www.youtube.com/watch?v=xHNZOssjHKA",
+        "video_id": "xHNZOssjHKA",
+        "vertical": true,
+        "summary": "A short announcing a Higgsfield API Christmas sale of up to 55% off through January 1, including Happy Wan at 55% off and Muse Video 2.0 at 50% off."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Can GPT-Ada Guess the Drawing Just by Watching the Artist’s Hand?",
+        "url": "https://www.youtube.com/watch?v=S5np1FZg_E4",
+        "video_id": "S5np1FZg_E4",
+        "vertical": true,
+        "summary": "A short experiment that hides the drawing and shows GPT-Ada only the artist’s hand movements, then asks viewers to guess before the sketch is revealed."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Higgsfield x Claude Opus 5.6 | CGI and VFX",
+        "url": "https://www.youtube.com/watch?v=Xfd-BoSUuDQ",
+        "video_id": "Xfd-BoSUuDQ",
+        "vertical": true,
+        "summary": "A short introducing Higgsfield with Claude Opus 5.6 for CGI and VFX, covering 3D asset generation, camera and lighting, destruction, smoke and fire, and face rigging through Higgsfield MCP in Claude."
+      }
+    ]
   }
 }
