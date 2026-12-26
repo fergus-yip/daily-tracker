@@ -1,0 +1,20 @@
+{
+  "date_hkt": "2026-12-26",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-12-25 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Build it a hundred times",
+          "url": "https://x.com/poteto/status/2136254383751098786",
+          "summary": "Lauren says you sometimes need to build the same thing a hundred times before you really figure out what the core of it is."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
