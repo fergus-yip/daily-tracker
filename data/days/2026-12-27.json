@@ -1,0 +1,33 @@
+{
+  "date_hkt": "2026-12-27",
+  "youtube": {
+    "content_date_hkt": "2026-12-26",
+    "pick_count": 3,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "RUN:TIME Sakuga Results | 23 Winning Films, $200,000 in Prizes",
+        "url": "https://www.youtube.com/watch?v=-4rxYG6IfEk",
+        "video_id": "-4rxYG6IfEk",
+        "vertical": true,
+        "summary": "Higgsfield posted the RUN:TIME Sakuga results: 23 winning animated shorts from a 96-hour contest that required something yellow on screen, with $200,000 in prizes."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Add Sound Effects in Claude Opus 5.6 | Higgsfield MCP x Epidemic Sound",
+        "url": "https://www.youtube.com/watch?v=N4Be_8OKRfY",
+        "video_id": "N4Be_8OKRfY",
+        "vertical": true,
+        "summary": "Claude Opus 5.6 can add synced sound effects from Epidemic Sound through Higgsfield MCP by dropping a clip into Claude and typing /sfx, with separate stem layers and no Epidemic Sound subscription."
+      },
+      {
+        "channel": "Gary Chen",
+        "title": "如果現在開始學 AI，我會先搞懂這幾件事",
+        "url": "https://www.youtube.com/watch?v=wuWShb3cBG0",
+        "video_id": "wuWShb3cBG0",
+        "vertical": false,
+        "summary": "Gary Chen maps where to start with AI, from a short history and how models work through prompts, context, tools, workflows, and agents, then suggests a learning path based on your goal."
+      }
+    ]
+  }
+}
