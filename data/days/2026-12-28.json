@@ -1,0 +1,20 @@
+{
+  "date_hkt": "2026-12-28",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-12-27 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Velocity without giving up quality",
+          "url": "https://x.com/poteto/status/2137227225854365799",
+          "summary": "Lauren says what people miss about the number-of-PRs meme is that speeding a team up without compromising quality is what decides the race in the long run, and that doing so takes a commitment to hard engineering work."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
