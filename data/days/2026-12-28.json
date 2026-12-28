@@ -16,5 +16,51 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-27",
+    "pick_count": 5,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Claude vs GPT-Ada: Same Prompt, 3D Snail Forest",
+        "url": "https://www.youtube.com/watch?v=d8Fatby3TXQ",
+        "video_id": "d8Fatby3TXQ",
+        "vertical": true,
+        "summary": "Claude Opus 5.6 and GPT-Ada each get one try at the same prompt for a tiny 3D forest with a slug, a beetle, and a snail, and one run took about 6 hours while the other took 20 minutes."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6",
+        "url": "https://www.youtube.com/watch?v=ZxOz0cq-Lz4",
+        "video_id": "ZxOz0cq-Lz4",
+        "vertical": false,
+        "summary": "Claude Opus 5.6 is given 12 hours to build a game from one prompt, producing 87 3D models with about 25 agents on rented GPUs, a playable game called TRAMONTANE, and the full bill."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Claude Opus 5.6 Turns Drawings Into a Cartoon",
+        "url": "https://www.youtube.com/watch?v=fXbmNn-fPtI",
+        "video_id": "fXbmNn-fPtI",
+        "vertical": true,
+        "summary": "Claude Opus 5.6 turns a sketchbook drawing of a bat and a bird into a full-color 2D cartoon, writing the whole animation as code."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "GPT-Ada Builds a 3D Parthenon From 10 Prompts",
+        "url": "https://www.youtube.com/watch?v=UN81mB1RAyU",
+        "video_id": "UN81mB1RAyU",
+        "vertical": true,
+        "summary": "GPT-Ada builds a 3D Parthenon from 10 prompts, including 46 Doric columns and a gold Athena about 40 feet tall."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "Is Kling 4.5 Preview the Best Model for AI Anime?",
+        "url": "https://www.youtube.com/watch?v=NMd2k-60kro",
+        "video_id": "NMd2k-60kro",
+        "vertical": true,
+        "summary": "Amina breaks down three Kling 4.5 Preview anime scenes on Higgsfield, from a quiet love story to a mage duel and a full-speed chase."
+      }
+    ]
   }
 }
