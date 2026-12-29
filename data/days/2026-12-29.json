@@ -1,5 +1,34 @@
 {
   "date_hkt": "2026-12-29",
+  "x": {
+    "pick_count_total": 3,
+    "watch_count": 3,
+    "trendy_count": 0,
+    "window_since": "2026-12-28 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Three skills for more autonomous agents",
+          "url": "https://x.com/poteto/status/2137630422595231887",
+          "summary": "Lauren describes three skills she's using in a new project that she thinks may be enough in 2027 for agents to work more autonomously: /design-principles records durable decision principles, /project-goals defines how to measure success, and /empirical-research tests new ideas against those principles."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Pstack will shrink more",
+          "url": "https://x.com/poteto/status/2137646172231909722",
+          "summary": "Asked whether pstack is retiring, Lauren replies that it will shrink more."
+        },
+        {
+          "handle": "poteto",
+          "short_title": "Skills left are for agent decisions",
+          "url": "https://x.com/poteto/status/2137671948754923576",
+          "summary": "Replying to an argument that skills still matter on large production codebases, Lauren says she shifts as far left as possible, so the only skills she has left are for teaching agents how to make decisions on her behalf."
+        }
+      ],
+      "trendy": []
+    }
+  },
   "youtube": {
     "content_date_hkt": "2026-12-28",
     "pick_count": 4,
