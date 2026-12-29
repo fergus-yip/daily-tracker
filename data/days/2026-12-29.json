@@ -1,0 +1,41 @@
+{
+  "date_hkt": "2026-12-29",
+  "youtube": {
+    "content_date_hkt": "2026-12-28",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Claude Opus 5.6 vs GPT-6.3: 3D Bike Race",
+        "url": "https://www.youtube.com/watch?v=hwsaw6NxCzY",
+        "video_id": "hwsaw6NxCzY",
+        "vertical": true,
+        "summary": "Claude Opus 5.6 and GPT-6.3 Astra each animate a 3D bike race down a mountain, stacked top and bottom, so you can compare which ride you liked more."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "How To Make AI UGC in 2027 Like a Pro (Full Tutorial)",
+        "url": "https://www.youtube.com/watch?v=uO6dowUfYlw",
+        "video_id": "uO6dowUfYlw",
+        "vertical": false,
+        "summary": "A full tutorial on making realistic UGC with Claude Opus 5.6 and Muse Video 2, covering product reviews, talking heads, and problem–solution ads for a business or faceless channel."
+      },
+      {
+        "channel": "Higgsfield AI",
+        "title": "Claude Opus 5.6 vs 4.8: One Monkey, Two Versions",
+        "url": "https://www.youtube.com/watch?v=pgjzeE1sdh4",
+        "video_id": "pgjzeE1sdh4",
+        "vertical": true,
+        "summary": "Claude Opus 5.6 and Opus 4.8 each animate a 3D skateboarding monkey on the street, so you can compare what changed between the two model versions."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "How to Make a Horror Anime with Claude Opus 5.6 (Full Workflow)",
+        "url": "https://www.youtube.com/watch?v=-M_xe0qRhhA",
+        "video_id": "-M_xe0qRhhA",
+        "vertical": false,
+        "summary": "A full workflow for The Seedlings, a horror anime short made in one Claude chat, from the script and character sheets in Soul 2.0 through Anime Studio scenes and director's notes that changed the ending."
+      }
+    ]
+  }
+}
