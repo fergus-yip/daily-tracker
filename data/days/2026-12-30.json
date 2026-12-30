@@ -1,0 +1,20 @@
+{
+  "date_hkt": "2026-12-30",
+  "x": {
+    "pick_count_total": 1,
+    "watch_count": 1,
+    "trendy_count": 0,
+    "window_since": "2026-12-29 08:00 HKT",
+    "sections": {
+      "watch_list": [
+        {
+          "handle": "poteto",
+          "short_title": "Stats from a multiplayer Grok Build project",
+          "url": "https://x.com/poteto/status/2137749795133354178",
+          "summary": "Lauren shares stats from her new project, managed in Grok Build: she stays in the loop with a coordinator Project that manages two other Projects, one of which she calls the Perf Demon, and four other people collaborate in those Projects, which she calls a great way to collaborate; the setup is light on skills and unstructured text and instead uses mechanical enforcement and extreme shift-left checks, and the slides show 4,654 commits landed on main in 7 days with no PRs, 99.98% clean landings, and one revert."
+        }
+      ],
+      "trendy": []
+    }
+  }
+}
