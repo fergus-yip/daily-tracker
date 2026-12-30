@@ -16,5 +16,43 @@
       ],
       "trendy": []
     }
+  },
+  "youtube": {
+    "content_date_hkt": "2026-12-29",
+    "pick_count": 4,
+    "items": [
+      {
+        "channel": "Higgsfield AI",
+        "title": "Make a Wish | The Scariest Anime Made With Al | Higgsfield Kling 4.5",
+        "url": "https://www.youtube.com/watch?v=C9n5c7YO7mU",
+        "video_id": "C9n5c7YO7mU",
+        "vertical": false,
+        "summary": "The finished animated sci-fi thriller, made with Claude and Higgsfield Kling 4.5, follows a dusk birthday picnic where Vera makes a wish and something climbs out of the crater."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "How to Make a Horror Anime in One Claude Chat",
+        "url": "https://www.youtube.com/watch?v=wjdYQFqkEPo",
+        "video_id": "wjdYQFqkEPo",
+        "vertical": true,
+        "summary": "A short look at directing The Seedlings, a horror anime, from one Claude chat in Higgsfield Anime Studio, covering art direction, character sheets, shots, and a re-cut from a single note."
+      },
+      {
+        "channel": "Higgsfield Animation",
+        "title": "How To Make An AI Animated Film From Scratch Using Claude",
+        "url": "https://www.youtube.com/watch?v=gAdMoQnENs4",
+        "video_id": "gAdMoQnENs4",
+        "vertical": false,
+        "summary": "A full walkthrough of making Make a Wish in one Claude chat: characters and locations in Soul 2.0, animation in Kling 4.5, and four cuts shaped by director's notes in Montage Desk."
+      },
+      {
+        "channel": "Kelly Tsai",
+        "title": "AI 都會寫程式了，非本科的人反而更有優勢？營養系出身、寫程式近 30 年的高見龍怎麼看？｜What's Next? EP25 ft. 高見龍｜Kelly Tsai",
+        "url": "https://www.youtube.com/watch?v=uytPoAG1cYM",
+        "video_id": "uytPoAG1cYM",
+        "vertical": false,
+        "summary": "In this What's Next? interview, Kelly talks with 高見龍, who studied nutrition and has coded for nearly 30 years, about whether non-CS backgrounds have an edge now that AI can write code, and about the engineering judgment vibe coding still needs."
+      }
+    ]
   }
 }
